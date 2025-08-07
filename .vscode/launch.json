@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "fijo",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "fijo (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "fijo (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "fijo (no debug)",
+            "request": "launch",
+            "type": "dart",
+            "noDebug": true
+        }
+    ]
+}
